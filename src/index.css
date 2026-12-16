@@ -1,0 +1,105 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* Tailwind CSS */
+@import "tailwindcss";
+
+/* Global Variables */
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e8e9e6;
+  background: #10110f;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #10110f;
+  overflow-x: hidden;
+}
+
+/* Form Elements */
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Typography */
+.font-orbitron {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Glass Effect */
+.glass {
+  background: #191b18;
+  border: 1px solid #2b2e29;
+  border-radius: 16px;
+}
+
+/* Background Pattern */
+.grid-bg {
+  background-image: radial-gradient(
+    #ffffff08 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
+
+/* Glow Effects */
+.glow-purple,
+.glow-cyan {
+  box-shadow: none;
+}
+
+/* Surface Component */
+.surface {
+  background: #191b18;
+  border: 1px solid #2b2e29;
+  border-radius: 16px;
+}
+
+/* Text Colors */
+.muted {
+  color: #92978e;
+}
+
+.accent {
+  color: #c4f06b;
+}
+
+/* Eyebrow Text */
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #92978e;
+  font-weight: 700;
+}
+
+/* Accent Background */
+.accent-bg {
+  background: #c4f06b;
+  color: #171a12;
+}
+
+/* Accessibility Focus */
+.focus-ring:focus-visible {
+  outline: 2px solid #c4f06b;
+  outline-offset: 3px;
+}
